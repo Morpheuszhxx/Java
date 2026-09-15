@@ -1,0 +1,13 @@
+ //@Morpheus_Zhang
+ //@Ethan_Zhang
+
+
+
+
+public class App {
+    public static void main(String[] args) throws Exception {
+        Game g = new Game();
+        g.game();
+    }
+
+}
